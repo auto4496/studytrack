@@ -5,6 +5,7 @@ import { hashPassword } from "../server/src/auth/password.js";
 import {
   browserPassword,
   browserTemplateId,
+  longTemplateDescription,
   longTemplateId,
   longTemplateTitle,
 } from "./fixtures";
@@ -84,6 +85,7 @@ export default async function setup() {
       data: {
         id: longTemplateId,
         title: longTemplateTitle,
+        description: longTemplateDescription,
         minMinutes: 1,
         maxMinutes: 1440,
         createdById: manager.id,
